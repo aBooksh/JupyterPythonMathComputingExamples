@@ -1,2 +1,2 @@
 # JupyterPythonMathComputingExamples
-Math Computing Jupyter Uploads
+Math Computing Jupyter Uploads from Bagheera
